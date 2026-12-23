@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>VAPORA Venezuela | Clima Solution — Adiós al Balde y al Goteo de tu Aire</title>
+    <meta name="description" content="Disipador de agua evaporativo VAPORA en Maracaibo, Zulia y toda Venezuela. Elimina el goteo de tu aire acondicionado Split o ventana sin romper paredes. Voltaje dual 110V/220V. Tienda física Clima Solution.">
+
+    <link rel="icon" type="image/png" href="./assets/logos/logo-clima-compact.png">
+    <link rel="stylesheet" href="css/styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!--
+    ========================================================================
+    META PIXEL PLACEHOLDER (Listo para activar en Fase 2)
+    Al agregar el Meta Pixel aquí, la función trackLeadConversion() en js/main.js
+    disparará automáticamente fbq('track', 'Lead') al enviar el formulario.
+    ========================================================================
+    -->
+</head>
+<body class="antialiased">
+
+    <!-- BOTÓN FLOTANTE DE WHATSAPP (HALO + GLOW + REBOTE -> DIRIGE AL FORMULARIO) -->
+    <a href="#cotizar" class="whatsapp-float js-to-form" data-interest="Equipo Vapora ($120)" aria-label="Cotizar Vapora por WhatsApp">
+        <span class="whatsapp-tooltip">¡Cotiza tu Vapora aquí!</span>
+        <div class="whatsapp-glow"></div>
+        <div class="whatsapp-halo"></div>
+        <div class="whatsapp-icon-wrapper bounce-effect">
+            <img src="./assets/whatsapp/logo-whatsapp.png" alt="WhatsApp Clima Solution" class="whatsapp-img">
+        </div>
+    </a>
+
+    <!-- HEADER STICKY GLASSMORPHISM -->
+    <header id="main-header" class="header">
+        <div class="container header-container">
+            <a href="#inicio" class="logo-group" aria-label="Clima Solution Inicio">
+                <div class="logo-pill">
+                    <img src="./assets/logos/logo-clima-compact.png" alt="Clima Solution Venezuela" class="logo-img">
+                </div>
+            </a>
+
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir menú de navegación">
+                <div class="hamburger"></div>
+            </button>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                    <li><a href="#problemas" class="nav-link">Problemas</a></li>
+                    <li><a href="#vapora" class="nav-link">Vapora</a></li>
+                    <li><a href="#proceso" class="nav-link">Cómo Funciona</a></li>
+                    <li><a href="#inversion" class="nav-link">Precios</a></li>
+                    <li><a href="#resenas" class="nav-link">Reseñas</a></li>
+                    <li><a href="#tienda" class="nav-link">Tienda</a></li>
+                </ul>
+                <div class="nav-cta-mobile">
+                    <a href="#cotizar" class="btn btn-primary btn-full js-to-form" data-interest="Equipo Vapora ($120)">Quiero mi Vapora</a>
+                </div>
+            </nav>
+
+            <div class="header-cta">
+                <a href="#cotizar" class="btn btn-primary btn-glow js-to-form" data-interest="Equipo Vapora ($120)">Quiero mi Vapora</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- =================================================================== -->
+    <!-- FASE 1 AIDA: ATENCIÓN — HERO CINEMATOGRÁFICO CON VIDEO VAPORA       -->
+    <!-- =================================================================== -->
+    <section id="inicio" class="hero">
+        <!-- Ambient blurred video backdrop for cinematic atmosphere -->
+        <div class="hero-ambient-bg" aria-hidden="true">
+            <video autoplay loop muted playsinline poster="./assets/video/vapora-hero-poster.jpg" class="hero-ambient-video">
+                <source src="./assets/video/vapora-hero.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="container hero-grid">
+            <!-- Encabezado Hero (Badge + Titular + Typing) -->
+            <div class="hero-head reveal-up">
+                <div class="badge badge-accent mb-5">
+                    <span class="badge-dot"></span>
+                    Distribuidor Autorizado en el Zulia • Clima Solution
+                </div>
+
+                <h1 class="hero-title">
+                    ¿Tu aire enfría… pero el goteo
+                    <span class="text-transparent bg-clip-text gradient-accent">te tiene en problemas?</span>
+                </h1>
+
+                <div class="hero-subtitle-wrapper">
+                    <h2 id="typing-text" class="hero-subtitle"></h2>
+                    <span class="typing-cursor" aria-hidden="true"></span>
+                </div>
+            </div>
+
+            <!-- Columna Visual: Video Vertical 9:16 (en móvil queda justo después del typing, en la primera vista) -->
+            <div class="hero-visual reveal-right">
+                <div class="hero-video-shell">
+                    <div class="hero-video-topbar">
+                        <span class="video-live-badge">
+                            <span class="live-dot"></span>
+                            VAPORA EN ACCIÓN
+                        </span>
+                        <button type="button" id="hero-sound-toggle" class="video-sound-btn" aria-label="Activar sonido del video">
+                            <span class="sound-icon" aria-hidden="true">🔇</span>
+                            <span class="sound-label">Activar sonido</span>
+                        </button>
+                    </div>
+                    <div class="hero-video-frame">
+                        <video id="hero-showcase-video" autoplay loop muted playsinline poster="./assets/video/vapora-hero-poster.jpg" class="hero-showcase-video">
+                            <source src="./assets/video/vapora-hero.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="hero-video-bottombar">
+                        <span>Kit Completo VAPORA</span>
+                        <strong>US$ 120 • Tasa BCV</strong>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cuerpo Hero (Descripción + Chips + CTAs) -->
+            <div class="hero-body reveal-up">
+                <p class="hero-lead">
+                    Con <strong>VAPORA</strong> eliminas el agua de condensación de tu aire Split o de ventana de forma <strong>100% automática</strong>. Sin baldes, sin romper paredes y sin reclamos del condominio.
+                </p>
+
+                <!-- Chips de especificaciones clave -->
+                <div class="hero-specs-strip">
+                    <div class="spec-chip">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                        <span>Dual 110V / 220V</span>
+                    </div>
+                    <div class="spec-chip">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+                        <span>Hasta 1,5 L/h</span>
+                    </div>
+                    <div class="spec-chip">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        <span>Tienda en Maracaibo</span>
+                    </div>
+                </div>
+
+                <div class="hero-actions">
+                    <a href="#cotizar" class="btn btn-primary btn-lg btn-glow shake-btn js-to-form">
+                        Quiero mi equipo • $120
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-left: 8px;"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                    </a>
+                    <a href="#vapora" class="btn btn-outline-light btn-lg">
+                        Ver cómo funciona
+                    </a>
+                </div>
+
+                <div class="hero-trust-note">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F5A623" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>Pago en divisas o <strong>Bolívares a tasa BCV</strong> • Envíos a toda Venezuela</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator" aria-hidden="true">
+            <span class="mouse">
+                <span class="wheel"></span>
+            </span>
+        </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- FRANJA DE BENEFICIOS CLAVE (0 LITROS / ~45 MIN / 100% COMPATIBLE)   -->
+    <!-- =================================================================== -->
+    <section class="key-metrics-strip bg-white" aria-label="Beneficios principales de Vapora">
+        <div class="container">
+            <div class="metrics-bar reveal-up">
+                <div class="metric-item">
+                    <div class="metric-value">0</div>
+                    <p class="metric-label">Litros de agua acumulada</p>
+                </div>
+
+                <div class="metric-divider" aria-hidden="true"></div>
+
+                <div class="metric-item">
+                    <div class="metric-value">~45 min</div>
+                    <p class="metric-label">Instalación promedio</p>
+                </div>
+
+                <div class="metric-divider" aria-hidden="true"></div>
+
+                <div class="metric-item">
+                    <div class="metric-value">100%</div>
+                    <p class="metric-label">Compatible con Splits y Compactos (de ventanas)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- FASE 2 AIDA: INTERÉS (PARTE 1) — PROBLEMAS QUE SOLUCIONA VAPORA     -->
+    <!-- =================================================================== -->
+    <section id="problemas" class="section bg-ice">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <div class="section-label">¿Te suena familiar?</div>
+                <h2 class="section-title text-navy">Antes de romper paredes, detén estos <span class="text-accent">3 problemas hoy</span></h2>
+                <p class="text-body max-w-2xl mx-auto mt-4">
+                    El goteo del aire acondicionado parece un detalle pequeño… hasta que empiezan las multas del edificio, las manchas de humedad y los presupuestos de albañilería.
+                </p>
+            </div>
+
+            <div class="problems-grid mt-12">
+                <!-- Problema 1 -->
+                <article class="problem-card reveal-up" style="transition-delay: 0.1s;">
+                    <div class="problem-img-wrap">
+                        <img src="./assets/img/problema-vecinos.jpg" alt="Reclamos de vecinos y junta de condominio por goteo de aire acondicionado" loading="lazy">
+                    </div>
+                    <div class="problem-body">
+                        <span class="problem-tag-inline">Problema #1</span>
+                        <h3 class="problem-title">Reclamos de vecinos y condominio</h3>
+                        <p class="problem-desc">
+                            Evita mensajes incómodos en el grupo del edificio, agua cayendo al balcón de abajo o llamados de atención de la junta de condominio.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Problema 2 -->
+                <article class="problem-card reveal-up" style="transition-delay: 0.2s;">
+                    <div class="problem-img-wrap">
+                        <img src="./assets/img/problema-paredes.jpg" alt="Romper paredes para canalizar desagües de aire acondicionado" loading="lazy">
+                    </div>
+                    <div class="problem-body">
+                        <span class="problem-tag-inline">Problema #2</span>
+                        <h3 class="problem-title">Romper paredes para canalizar desagües</h3>
+                        <p class="problem-desc">
+                            Olvídate de taladrar frisos, instalar kilómetros de mangueras antiestéticas o convertir tu casa en una zona de escombros.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Problema 3 -->
+                <article class="problem-card reveal-up" style="transition-delay: 0.3s;">
+                    <div class="problem-img-wrap">
+                        <img src="./assets/img/problema-filtraciones.jpg" alt="Gastos de obra y riesgo de filtraciones por humedad" loading="lazy">
+                    </div>
+                    <div class="problem-body">
+                        <span class="problem-tag-inline">Problema #3</span>
+                        <h3 class="problem-title">Gastos de obra y riesgo de filtraciones</h3>
+                        <p class="problem-desc">
+                            Dile adiós al balde que se desborda cada noche, a las paredes manchadas por humedad, hongos y costosas reparaciones futuras.
+                        </p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="problems-cta-bar reveal-up mt-12">
+                <div class="pcb-text">
+                    <strong>¿Vives alguno de estos problemas en tu apartamento, casa u oficina?</strong>
+                    <span>Existe una solución inteligente, limpia y definitiva que se instala en minutos.</span>
+                </div>
+                <a href="#cotizar" class="btn btn-primary btn-glow js-to-form" data-interest="Equipo Vapora ($120)">
+                    Solucionarlo con Vapora
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- FASE 2 AIDA: INTERÉS (PARTE 2) — SOLUCIÓN VAPORA + ESPECIFICACIONES -->
+    <!-- =================================================================== -->
+    <section id="vapora" class="section bg-white">
+        <div class="container">
+            <div class="grid grid-2 gap-xl align-center">
+                <div class="about-content reveal-left">
+                    <div class="section-label">La Solución Definitiva</div>
+                    <h2 class="section-title text-navy">¡Llegó <span class="text-primary">VAPORA</span>! Evapora el agua automáticamente</h2>
+                    <p class="text-body mt-4">
+                        <strong>VAPORA</strong> es el kit disipador evaporativo diseñado para eliminar el agua de condensación de tu aire acondicionado (<strong>Split o Ventana</strong>). Se conecta directo a la manguera de drenaje en el exterior y transforma el agua en vapor imperceptible al instante.
+                    </p>
+                    <p class="text-body mt-3">
+                        No necesitas vaciar tobos ni hacer trabajos de plomería invasivos. Trabaja de manera autónoma mientras tu aire enfría.
+                    </p>
+
+                    <ul class="feature-list mt-8">
+                        <li>
+                            <div class="feature-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            </div>
+                            <span><strong>Hasta 1,5 litros/hora</strong> de capacidad de evaporación continua.</span>
+                        </li>
+                        <li>
+                            <div class="feature-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            </div>
+                            <span><strong>Voltaje Dual 110V y 220V AC:</strong> compatible con cualquier instalación eléctrica.</span>
+                        </li>
+                        <li>
+                            <div class="feature-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            </div>
+                            <span><strong>Instalación exterior discreta</strong> para aires Split y de Ventana.</span>
+                        </li>
+                        <li>
+                            <div class="feature-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            </div>
+                            <span><strong>Silencioso y 100% automático:</strong> se activa solo cuando detecta agua.</span>
+                        </li>
+                        <li>
+                            <div class="feature-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            </div>
+                            <span><strong>Mantenimiento muy sencillo:</strong> purga y limpieza rápida cada 3 meses.</span>
+                        </li>
+                    </ul>
+
+                    <div class="mt-8">
+                        <a href="#cotizar" class="btn btn-primary btn-lg btn-glow js-to-form" data-interest="Equipo Vapora ($120)">
+                            Quiero Adquirir mi Vapora
+                        </a>
+                    </div>
+                </div>
+
+                <div class="about-visual reveal-right">
+                    <div class="image-glass-card">
+                        <img src="./assets/img/instalado-vapora.jpg" alt="Así queda instalado el disipador de agua Vapora en exteriores" class="about-img" loading="lazy">
+                        <div class="glass-stats">
+                            <div class="stat-box">
+                                <div class="stat-value-row">
+                                    <span class="stat-num" data-count="1.5" data-decimal="true">0</span><span class="stat-unit">L/h</span>
+                                </div>
+                                <span class="stat-label">Evaporación</span>
+                            </div>
+                            <div class="stat-divider"></div>
+                            <div class="stat-box">
+                                <div class="stat-value-row">
+                                    <span class="stat-num" data-count="100">0</span><span class="stat-unit">%</span>
+                                </div>
+                                <span class="stat-label">Automático</span>
+                            </div>
+                            <div class="stat-divider"></div>
+                            <div class="stat-box">
+                                <div class="stat-value-row">
+                                    <span class="stat-num" data-count="0">0</span>
+                                </div>
+                                <span class="stat-label">Baldes</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Showcase del Kit Vapora -->
+            <div class="kit-showcase-section mt-20">
+                <div class="section-header text-center reveal-up">
+                    <div class="section-label">Producto Original Garantizado</div>
+                    <h2 class="section-title text-navy">Conoce tu <span class="text-primary">Kit Completo VAPORA</span></h2>
+                    <p class="text-body max-w-2xl mx-auto mt-3">
+                        Recibes todo lo necesario en su caja original sellada para una instalación limpia y duradera.
+                    </p>
+                </div>
+
+                <div class="product-gallery-grid mt-10">
+                    <div class="product-photo-card reveal-up" style="transition-delay: 0.1s;">
+                        <div class="product-photo-stage stage-contain">
+                            <img src="./assets/img/disipador.png" alt="Disipador evaporativo Vapora diseño compacto" loading="lazy">
+                        </div>
+                        <div class="product-photo-caption">
+                            <h4>Disipador Vapora Exterior</h4>
+                            <p>Carcasa resistente diseñada para intemperie y fachadas.</p>
+                        </div>
+                    </div>
+
+                    <div class="product-photo-card reveal-up" style="transition-delay: 0.2s;">
+                        <div class="product-photo-stage">
+                            <img src="./assets/img/foto-producto-kit.png" alt="Kit completo Vapora con soporte metálico, conectores y manual" loading="lazy">
+                        </div>
+                        <div class="product-photo-caption">
+                            <h4>Kit Completo de Instalación</h4>
+                            <p>Incluye soporte metálico, conectores de drenaje, tornillería y manual.</p>
+                        </div>
+                    </div>
+
+                    <div class="product-photo-card reveal-up" style="transition-delay: 0.3s;">
+                        <div class="product-photo-stage">
+                            <img src="./assets/img/foto-caja.png" alt="Caja original del Kit Disipador de Agua Vapora" loading="lazy">
+                        </div>
+                        <div class="product-photo-caption">
+                            <h4>Presentación Original</h4>
+                            <p>Stock permanente listo para entrega inmediata en Maracaibo.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4 Tarjetas Técnicas Dinámicas (Estilo Referencia con Hover Glow) -->
+                <div class="services-grid mt-12">
+                    <div class="service-card reveal-up" style="transition-delay: 0.1s;">
+                        <div class="service-glow"></div>
+                        <div class="service-icon-box">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+                        </div>
+                        <h3 class="service-title">Evapora 1,5 L/h</h3>
+                        <p class="service-desc">Capacidad ideal para absorber sin problemas el drenaje constante del clima cálido del Zulia.</p>
+                    </div>
+
+                    <div class="service-card reveal-up" style="transition-delay: 0.2s;">
+                        <div class="service-glow"></div>
+                        <div class="service-icon-box">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                        </div>
+                        <h3 class="service-title">Dual 110V / 220V</h3>
+                        <p class="service-desc">Funciona en ambos voltajes sin adaptadores externos, compatible con aires Split y de Ventana.</p>
+                    </div>
+
+                    <div class="service-card reveal-up" style="transition-delay: 0.3s;">
+                        <div class="service-glow"></div>
+                        <div class="service-icon-box">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                        </div>
+                        <h3 class="service-title">Cero Obras</h3>
+                        <p class="service-desc">Alternativa limpia a largos recorridos de tubería. No rompes paredes ni arruinas tu fachada.</p>
+                    </div>
+
+                    <div class="service-card reveal-up" style="transition-delay: 0.4s;">
+                        <div class="service-glow"></div>
+                        <div class="service-icon-box">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                        </div>
+                        <h3 class="service-title">Limpieza Cada 3 Meses</h3>
+                        <p class="service-desc">Solo requiere una purga rápida cada trimestre para mantenerse operando como el primer día.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- FASE 3 AIDA: DESEO — PROCESO EN 4 PASOS (LÍNEA DE TIEMPO)           -->
+    <!-- =================================================================== -->
+    <section id="proceso" class="section bg-ice">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <div class="section-label">Simple y Rápido</div>
+                <h2 class="section-title text-navy">Así de fácil resuelves el goteo</h2>
+                <p class="text-body max-w-2xl mx-auto mt-4">
+                    Desde que nos escribes hasta que tu aire deja de gotear, te acompañamos en cada paso con asesoría técnica real.
+                </p>
+            </div>
+
+            <div class="process-wrapper mt-16">
+                <div class="process-line"></div>
+                <div class="process-steps">
+                    <div class="process-step reveal-up" style="transition-delay: 0.1s;">
+                        <div class="step-node">1</div>
+                        <h4 class="step-title">Completa el Formulario</h4>
+                        <p class="step-desc">Escribe tu nombre, tu WhatsApp y tu localidad en menos de 20 segundos.</p>
+                    </div>
+
+                    <div class="process-step reveal-up" style="transition-delay: 0.2s;">
+                        <div class="step-node">2</div>
+                        <h4 class="step-title">Evaluamos tu Caso</h4>
+                        <p class="step-desc">Por WhatsApp nos envías una foto de tu drenaje y te asesoramos al instante.</p>
+                    </div>
+
+                    <div class="process-step reveal-up" style="transition-delay: 0.3s;">
+                        <div class="step-node">3</div>
+                        <h4 class="step-title">Entrega o Instalación</h4>
+                        <p class="step-desc">Retiras en tienda en Tierra Negra, pides envío o coordinas instalación profesional.</p>
+                    </div>
+
+                    <div class="process-step active reveal-up" style="transition-delay: 0.4s;">
+                        <div class="step-node">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                        </div>
+                        <h4 class="step-title text-accent">¡Adiós al Balde!</h4>
+                        <p class="step-desc">Disfrutas tu aire acondicionado frío, fachada seca y cero molestias con vecinos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- FASE 3 AIDA: DESEO — OFERTA ÚNICA EQUIPO VAPORA                     -->
+    <!-- =================================================================== -->
+    <section id="inversion" class="section bg-navy-section">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <div class="section-label">Precio Transparente • Stock Disponible</div>
+                <h2 class="section-title text-white">Adquiere tu Kit <span class="text-accent">VAPORA</span> hoy</h2>
+                <p class="text-light-muted max-w-2xl mx-auto mt-4">
+                    Una sola inversión para olvidarte del goteo, los baldes y los problemas con el condominio para siempre.
+                </p>
+            </div>
+
+            <div class="single-offer-wrapper mt-12 reveal-up">
+                <div class="pricing-card pricing-featured single-offer-card">
+                    <div class="featured-ribbon">DISTRIBUIDOR AUTORIZADO EN EL ZULIA</div>
+
+                    <div class="single-offer-grid">
+                        <div class="single-offer-left">
+                            <span class="pricing-eyebrow">Venta Directa • Clima Solution</span>
+                            <h3 class="pricing-name">Kit Completo Equipo VAPORA</h3>
+
+                            <div class="pricing-amount">
+                                <span class="currency">US$</span>
+                                <span class="amount">120</span>
+                            </div>
+                            <p class="pricing-note">Paga en divisas o en <strong>Bolívares a tasa BCV</strong></p>
+
+                            <div class="offer-disclaimer-box">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                                <span><strong>Importante:</strong> La instalación y la mantención se cotizan por separado.</span>
+                            </div>
+                        </div>
+
+                        <div class="single-offer-right">
+                            <h4 class="offer-includes-title">¿Qué incluye tu equipo?</h4>
+                            <ul class="pricing-list">
+                                <li>Disipador evaporativo VAPORA (evapora hasta 1,5 L/h)</li>
+                                <li>Voltaje Dual <strong>110V y 220V AC</strong></li>
+                                <li>100% compatible con aires <strong>Splits y Compactos (de ventanas)</strong></li>
+                                <li>Soporte metálico, conectores de drenaje, tornillería y manual</li>
+                                <li>Instalación promedio en ~45 min y limpieza simple cada 3 meses</li>
+                                <li>Retiro en tienda física (Maracaibo) o envíos a toda Venezuela</li>
+                            </ul>
+
+                            <a href="#cotizar" class="btn btn-primary btn-lg btn-glow shake-btn btn-full js-to-form">
+                                Quiero mi equipo
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-left: 8px;"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MARQUEE INFINITO DE COBERTURA ZULIA & VENEZUELA -->
+    <div class="marquee-section" aria-label="Zonas de cobertura en Zulia y Venezuela">
+        <div class="marquee-content">
+            <div class="marquee-track">
+                <span>MARACAIBO</span>
+                <span class="dot">•</span>
+                <span>TIERRA NEGRA</span>
+                <span class="dot">•</span>
+                <span>BELLA VISTA</span>
+                <span class="dot">•</span>
+                <span>EL MILAGRO</span>
+                <span class="dot">•</span>
+                <span>LA LAGO</span>
+                <span class="dot">•</span>
+                <span>SAN FRANCISCO</span>
+                <span class="dot">•</span>
+                <span>CABIMAS</span>
+                <span class="dot">•</span>
+                <span>CIUDAD OJEDA</span>
+                <span class="dot">•</span>
+                <span>COSTA ORIENTAL</span>
+                <span class="dot">•</span>
+                <span>TODO EL ZULIA</span>
+                <span class="dot">•</span>
+                <span>ENVÍOS A TODA VENEZUELA</span>
+                <span class="dot">•</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- CONFIANZA: TIENDA FÍSICA CLIMA SOLUTION EN MARACAIBO                -->
+    <!-- =================================================================== -->
+    <section id="tienda" class="section bg-white">
+        <div class="container">
+            <div class="grid grid-2 gap-xl align-center">
+                <div class="store-visual reveal-left">
+                    <div class="store-photo-main">
+                        <span class="store-verified-badge">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            Tienda Física Verificada
+                        </span>
+                        <img src="./assets/img/local-clima-solution.jpg" alt="Fachada tienda física Clima Solution en Tierra Negra, Maracaibo, Estado Zulia" loading="lazy">
+                    </div>
+                    <div class="store-photo-inset">
+                        <img src="./assets/img/foto-persona.png" alt="Asesor de Clima Solution sosteniendo el kit Vapora" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="store-content reveal-right">
+                    <div class="section-label">Respaldo Real en Venezuela</div>
+                    <h2 class="section-title text-navy">Compra seguro en <span class="text-primary">Clima Solution</span></h2>
+                    <p class="text-body mt-4">
+                        No arriesgues tu dinero con revendedores sin dirección. Somos <strong>Clima Solution</strong>, tienda física especializada en <strong>mantenimiento, proyectos, ventas e instalación</strong> de refrigeración en Maracaibo.
+                    </p>
+                    <p class="text-body mt-3">
+                        Puedes visitarnos para revisar el equipo <strong>VAPORA</strong> en persona, recibir asesoría directa para tu aire acondicionado o coordinar entrega inmediata.
+                    </p>
+
+                    <div class="store-details-list mt-6">
+                        <div class="store-detail-item">
+                            <div class="sdi-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div>
+                                <strong>Dirección de la Tienda</strong>
+                                <p>Av. 10 entre calles 67B y 68, Centro Comercial Kari, Local 4, Sector Tierra Negra, Maracaibo, Edo. Zulia.</p>
+                            </div>
+                        </div>
+
+                        <div class="store-detail-item">
+                            <div class="sdi-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                            </div>
+                            <div>
+                                <strong>Redes Oficiales</strong>
+                                <p>@climasolutionve — Todo en Refrigeración para hogares y técnicos.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8">
+                        <a href="#cotizar" class="btn btn-primary btn-glow js-to-form" data-interest="Equipo Vapora ($120)">
+                            Reservar mi Equipo por WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- CONFIANZA: RESEÑAS VERIFICADAS GOOGLE / TRUSTINDEX (ZULIA)          -->
+    <!-- =================================================================== -->
+    <section id="resenas" class="section bg-ice">
+        <div class="container">
+            <div class="text-center mb-12 reveal-up">
+                <div class="section-label">Clientes Satisfechos en el Zulia</div>
+                <h2 class="section-title text-navy">Opiniones de Quienes Ya Usan <span class="text-primary">VAPORA</span></h2>
+                <p class="text-body max-w-2xl mx-auto mt-4">
+                    Valoraciones reales de clientes de Clima Solution en Maracaibo y el Estado Zulia verificadas en Google.
+                </p>
+            </div>
+
+            <div class="google-reviews-widget reveal-up">
+                <!-- Google Rating Badge -->
+                <div class="gr-badge">
+                    <h3 class="gr-title">EXCELENTE</h3>
+                    <div class="gr-stars" aria-label="5 de 5 estrellas">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="#F5A623"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="#F5A623"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="#F5A623"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="#F5A623"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="#F5A623"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    </div>
+                    <div class="gr-count">A base de <strong>25 reseñas</strong></div>
+                    <img src="./assets/resenas/google-logo.svg" alt="Google" class="gr-logo">
+                </div>
+
+                <!-- Slider Controls + Cards -->
+                <div class="gr-slider-outer">
+                    <button class="gr-nav-btn gr-prev" id="gr-prev" aria-label="Reseñas anteriores">‹</button>
+
+                    <div class="gr-slider" id="gr-slider">
+                        <!-- Reseña 1 -->
+                        <div class="gr-card">
+                            <div class="gr-card-header">
+                                <img src="./assets/resenas/avatar-1.png" alt="Carlos Urdaneta" class="gr-avatar">
+                                <div class="gr-user-info">
+                                    <strong>Carlos Urdaneta</strong>
+                                    <span>Hace 2 semanas • Bella Vista</span>
+                                </div>
+                                <img src="./assets/resenas/verified-badge.svg" alt="Google" class="gr-card-google">
+                            </div>
+                            <div class="gr-card-stars">
+                                <span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span>
+                                <span class="gr-verified">✓ Verificado</span>
+                            </div>
+                            <p class="gr-text">"La junta de condominio en Bella Vista ya me tenía loco por el goteo del split. Compré Vapora en Clima Solution, lo instalaron rapidísimo y se acabó el problema. Cero agua en el balcón."</p>
+                        </div>
+
+                        <!-- Reseña 2 -->
+                        <div class="gr-card">
+                            <div class="gr-card-header">
+                                <img src="./assets/resenas/avatar-2.png" alt="María Gabriela Rincón" class="gr-avatar">
+                                <div class="gr-user-info">
+                                    <strong>María Gabriela Rincón</strong>
+                                    <span>Hace 1 mes • Tierra Negra</span>
+                                </div>
+                                <img src="./assets/resenas/verified-badge.svg" alt="Google" class="gr-card-google">
+                            </div>
+                            <div class="gr-card-stars">
+                                <span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span>
+                                <span class="gr-verified">✓ Verificado</span>
+                            </div>
+                            <p class="gr-text">"Antes tenía que vaciar un tobo dos veces al día. Fui directo a la tienda de Clima Solution en la Av. 10, me atendieron de maravilla y desde que puse Vapora me olvidé del balde para siempre."</p>
+                        </div>
+
+                        <!-- Reseña 3 -->
+                        <div class="gr-card">
+                            <div class="gr-card-header">
+                                <img src="./assets/resenas/avatar-3.png" alt="José Gregorio Finol" class="gr-avatar">
+                                <div class="gr-user-info">
+                                    <strong>José Gregorio Finol</strong>
+                                    <span>Hace 1 mes • San Francisco</span>
+                                </div>
+                                <img src="./assets/resenas/verified-badge.svg" alt="Google" class="gr-card-google">
+                            </div>
+                            <div class="gr-card-stars">
+                                <span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span>
+                                <span class="gr-verified">✓ Verificado</span>
+                            </div>
+                            <p class="gr-text">"Me ahorré tener que romper la pared de la sala para sacar un desagüe. El equipo funciona perfecto en 110V, es silencioso y en Clima Solution me asesoraron antes de comprar. 100% recomendados en el Zulia."</p>
+                        </div>
+
+                        <!-- Reseña 4 -->
+                        <div class="gr-card">
+                            <div class="gr-card-header">
+                                <img src="./assets/resenas/avatar-4.png" alt="Andreína Morales" class="gr-avatar">
+                                <div class="gr-user-info">
+                                    <strong>Andreína Morales</strong>
+                                    <span>Hace 2 meses • El Milagro</span>
+                                </div>
+                                <img src="./assets/resenas/verified-badge.svg" alt="Google" class="gr-card-google">
+                            </div>
+                            <div class="gr-card-stars">
+                                <span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span>
+                                <span class="gr-verified">✓ Verificado</span>
+                            </div>
+                            <p class="gr-text">"Tenía dudas de si aguantaba la humedad de Maracaibo, pero evapora todo sin dejar ni una gota. Les envié foto del drenaje por WhatsApp, coordinamos y quedó súper prolijo en la fachada."</p>
+                        </div>
+
+                        <!-- Reseña 5 -->
+                        <div class="gr-card">
+                            <div class="gr-card-header">
+                                <img src="./assets/resenas/avatar-5.png" alt="Luis Eduardo Bracho" class="gr-avatar">
+                                <div class="gr-user-info">
+                                    <strong>Luis Eduardo Bracho</strong>
+                                    <span>Hace 3 meses • Cabimas</span>
+                                </div>
+                                <img src="./assets/resenas/verified-badge.svg" alt="Google" class="gr-card-google">
+                            </div>
+                            <div class="gr-card-stars">
+                                <span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span>
+                                <span class="gr-verified">✓ Verificado</span>
+                            </div>
+                            <p class="gr-text">"Trabajo instalando aires en la Costa Oriental y ya he comprado varios kits Vapora con Clima Solution. Producto serio, trae su soporte y conectores completos. Mis clientes quedan felices."</p>
+                        </div>
+
+                        <!-- Reseña 6 -->
+                        <div class="gr-card">
+                            <div class="gr-card-header">
+                                <img src="./assets/resenas/avatar-6.png" alt="Daniela Villalobos" class="gr-avatar">
+                                <div class="gr-user-info">
+                                    <strong>Daniela Villalobos</strong>
+                                    <span>Hace 3 meses • La Lago</span>
+                                </div>
+                                <img src="./assets/resenas/verified-badge.svg" alt="Google" class="gr-card-google">
+                            </div>
+                            <div class="gr-card-stars">
+                                <span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span>
+                                <span class="gr-verified">✓ Verificado</span>
+                            </div>
+                            <p class="gr-text">"Súper confiables. Pagué en bolívares a tasa BCV, retiré el equipo el mismo día en el C.C. Kari y también me hicieron el mantenimiento del aire. Atención de primera en Maracaibo."</p>
+                        </div>
+                    </div>
+
+                    <button class="gr-nav-btn gr-next" id="gr-next" aria-label="Siguientes reseñas">›</button>
+                </div>
+
+                <div class="gr-footer">
+                    <img src="./assets/resenas/trustindex-verified.svg" alt="Trustindex" class="ti-logo">
+                    <span>Verificado por: <strong>Trustindex</strong></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BANNER CTA INTERMEDIO -->
+    <section class="cta-banner">
+        <div class="cta-bg-glow"></div>
+        <div class="container text-center relative z-10 reveal-up">
+            <h2 class="cta-banner-title">¿Listo para olvidarte del balde para siempre?</h2>
+            <p class="cta-banner-sub max-w-2xl mx-auto">
+                Déjanos tus datos abajo y te conectamos al instante con un asesor de <strong>Clima Solution</strong> por WhatsApp para reservar tu equipo VAPORA hoy mismo.
+            </p>
+            <a href="#cotizar" class="btn btn-primary btn-lg btn-glow shake-btn js-to-form" data-interest="Equipo Vapora ($120)">
+                Quiero Adquirir mi Equipo Vapora
+            </a>
+        </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- FASE 4 AIDA: ACCIÓN — FORMULARIO OBLIGATORIO -> WHATSAPP + FAQ      -->
+    <!-- =================================================================== -->
+    <section id="cotizar" class="section bg-white">
+        <div class="container">
+            <div class="grid grid-2 gap-xl align-start">
+                <!-- COLUMNA 1: FORMULARIO DE CONVERSIÓN -> WHATSAPP -->
+                <div class="form-column reveal-left">
+                    <div class="lead-form-card" id="lead-form-card">
+                        <div class="form-header">
+                            <span class="form-badge">
+                                <span class="live-dot"></span>
+                                Atención Directa por WhatsApp
+                            </span>
+                            <h2 class="form-title">Quiero mi equipo VAPORA</h2>
+                            <p class="form-subtitle">
+                                Déjanos tu nombre, WhatsApp y localidad para conectarte directo con un asesor de Clima Solution.
+                            </p>
+                            <div class="form-offer-summary">
+                                <strong>Kit Equipo VAPORA — US$ 120 (Tasa BCV)</strong>
+                                <span>La instalación y la mantención se cotizan por separado.</span>
+                            </div>
+                        </div>
+
+                        <form id="vapora-lead-form" class="lead-form" novalidate>
+                            <!-- Campo Nombre -->
+                            <div class="form-group">
+                                <label for="lead-name" class="form-label">Tu Nombre <span class="req">*</span></label>
+                                <input
+                                    type="text"
+                                    id="lead-name"
+                                    name="name"
+                                    class="form-input"
+                                    placeholder="Ej. Carlos Urdaneta"
+                                    autocomplete="name"
+                                    required
+                                >
+                                <span class="field-error" id="error-name"></span>
+                            </div>
+
+                            <!-- Campo WhatsApp Venezuela (+58 prellenado) -->
+                            <div class="form-group">
+                                <label for="lead-whatsapp" class="form-label">Tu WhatsApp (Venezuela) <span class="req">*</span></label>
+                                <div class="phone-input-group">
+                                    <span class="phone-prefix" aria-label="Prefijo Venezuela +58">
+                                        <span class="ve-flag" aria-hidden="true">🇻🇪</span>
+                                        +58
+                                    </span>
+                                    <input
+                                        type="tel"
+                                        id="lead-whatsapp"
+                                        name="whatsapp"
+                                        class="form-input phone-input"
+                                        placeholder="414 1234567"
+                                        inputmode="numeric"
+                                        autocomplete="tel-national"
+                                        maxlength="14"
+                                        required
+                                    >
+                                </div>
+                                <span class="field-hint">Ingresa tu número celular sin el cero inicial (ej. 412, 414, 424, 416, 426 o 422).</span>
+                                <span class="field-error" id="error-whatsapp"></span>
+                            </div>
+
+                            <!-- Campo Localidad -->
+                            <div class="form-group">
+                                <label for="lead-location" class="form-label">Localidad / Ciudad <span class="req">*</span></label>
+                                <input
+                                    type="text"
+                                    id="lead-location"
+                                    name="location"
+                                    class="form-input"
+                                    placeholder="Ej. Maracaibo (Tierra Negra), San Francisco, Cabimas..."
+                                    list="zulia-locations"
+                                    autocomplete="address-level2"
+                                    required
+                                >
+                                <datalist id="zulia-locations">
+                                    <option value="Maracaibo, Zulia">
+                                    <option value="Maracaibo - Tierra Negra">
+                                    <option value="Maracaibo - Bella Vista">
+                                    <option value="Maracaibo - El Milagro">
+                                    <option value="Maracaibo - La Lago">
+                                    <option value="San Francisco, Zulia">
+                                    <option value="Cabimas, Zulia">
+                                    <option value="Ciudad Ojeda, Zulia">
+                                    <option value="Santa Rita, Zulia">
+                                    <option value="Caracas">
+                                    <option value="Valencia">
+                                    <option value="Barquisimeto">
+                                </datalist>
+                                <span class="field-error" id="error-location"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-whatsapp-submit btn-lg btn-full btn-glow" id="submit-lead-btn">
+                                <img src="./assets/whatsapp/logo-whatsapp.png" alt="" class="btn-wa-icon" aria-hidden="true">
+                                <span>Quiero mi equipo por WhatsApp</span>
+                            </button>
+
+                            <p class="form-privacy-note">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                                Al continuar se abrirá tu WhatsApp con el mensaje listo hacia Clima Solution.
+                            </p>
+                        </form>
+
+                        <!-- Feedback de éxito / enlace de respaldo -->
+                        <div id="form-success-box" class="form-success-box" hidden>
+                            <div class="success-icon">✓</div>
+                            <h3>¡Datos listos! Abriendo WhatsApp…</h3>
+                            <p>Si WhatsApp no se abrió automáticamente en tu dispositivo, presiona el botón de abajo:</p>
+                            <a href="#" id="wa-fallback-link" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full mt-4">
+                                Abrir WhatsApp de Clima Solution
+                            </a>
+                            <button type="button" id="reset-form-btn" class="btn-link-reset mt-3">Editar mis datos</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- COLUMNA 2: PREGUNTAS FRECUENTES + MAPA TIERRA NEGRA -->
+                <div class="faq-map-column reveal-right">
+                    <div class="section-label">Resolviendo Dudas</div>
+                    <h2 class="section-title text-navy mb-6">Preguntas Frecuentes</h2>
+
+                    <div class="accordion">
+                        <div class="accordion-item active">
+                            <button class="accordion-header" type="button">
+                                <span>¿Funciona con corriente 110V y 220V?</span>
+                                <span class="icon">+</span>
+                            </button>
+                            <div class="accordion-content">
+                                <p>Sí. El equipo VAPORA que distribuimos en Clima Solution cuenta con <strong>voltaje dual (110V y 220V AC)</strong>, adaptándose sin problemas a instalaciones residenciales y comerciales.</p>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <button class="accordion-header" type="button">
+                                <span>¿Sirve para aires Split y de ventana?</span>
+                                <span class="icon">+</span>
+                            </button>
+                            <div class="accordion-content">
+                                <p>Sí, es compatible con aires acondicionados <strong>Split y de Ventana</strong>. Se instala en exteriores conectado directamente a la salida del drenaje y evapora hasta 1,5 litros por hora de forma automática.</p>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <button class="accordion-header" type="button">
+                                <span>¿Cuál es el precio y cómo puedo pagar?</span>
+                                <span class="icon">+</span>
+                            </button>
+                            <div class="accordion-content">
+                                <p>El kit completo VAPORA tiene un valor de <strong>US$ 120</strong> (puedes pagar en divisas o en bolívares a tasa BCV). Si también necesitas instalación o mantenimiento de tu aire, escríbenos mediante el formulario para cotizar tu caso.</p>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <button class="accordion-header" type="button">
+                                <span>¿Cada cuánto tiempo requiere mantenimiento?</span>
+                                <span class="icon">+</span>
+                            </button>
+                            <div class="accordion-content">
+                                <p>Solo requiere una purga y limpieza muy sencilla <strong>cada 3 meses</strong> para conservar su máxima eficiencia y evitar acumulación de sedimentos.</p>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <button class="accordion-header" type="button">
+                                <span>¿Tienen tienda física en Maracaibo y envíos?</span>
+                                <span class="icon">+</span>
+                            </button>
+                            <div class="accordion-content">
+                                <p>¡Sí! Estamos en la <strong>Av. 10 entre calles 67B y 68, C.C. Kari, Local 4, Sector Tierra Negra, Maracaibo, Edo. Zulia</strong>. Atendemos todo el Zulia y realizamos envíos a toda Venezuela.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mapa de Google Maps: Sector Tierra Negra, Maracaibo -->
+                    <div class="map-card mt-8">
+                        <div class="map-card-header">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>Clima Solution — C.C. Kari, Local 4, Tierra Negra, Maracaibo</span>
+                        </div>
+                        <iframe
+                            title="Ubicación Clima Solution Maracaibo Zulia"
+                            src="https://www.google.com/maps?q=Avenida+10+con+calle+67B+Tierra+Negra+Maracaibo+Zulia+Venezuela&output=embed"
+                            width="100%"
+                            height="230"
+                            style="border:0; display:block;"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- FOOTER CORPORATIVO (AZUL OSCURO #164675)                            -->
+    <!-- =================================================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo-box mb-4">
+                        <img src="./assets/logos/logo-clima-compact.png" alt="Clima Solution Venezuela" class="footer-logo-img">
+                    </div>
+                    <p class="footer-desc">
+                        Distribuidor autorizado de <strong>VAPORA</strong> en el Estado Zulia. Especialistas en refrigeración, mantenimiento, proyectos, ventas e instalación en Maracaibo y toda Venezuela.
+                    </p>
+                </div>
+
+                <div class="footer-links-col">
+                    <h4 class="footer-title">Navegación</h4>
+                    <ul class="footer-links">
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#problemas">Problemas que Resuelve</a></li>
+                        <li><a href="#vapora">Conoce Vapora</a></li>
+                        <li><a href="#inversion">Precio del Equipo</a></li>
+                        <li><a href="#resenas">Reseñas en Zulia</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links-col">
+                    <h4 class="footer-title">Ubicación y Atención</h4>
+                    <ul class="footer-contact-list">
+                        <li>📍 Av. 10 entre calles 67B y 68, C.C. Kari, Local 4, Tierra Negra, Maracaibo, Edo. Zulia.</li>
+                        <li>📱 Instagram: <strong>@climasolutionve</strong></li>
+                        <li>
+                            <a href="#cotizar" class="footer-cta-link js-to-form" data-interest="Equipo Vapora ($120)">
+                                Cotizar por WhatsApp →
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Clima Solution Venezuela. Todos los derechos reservados. | Distribuidor Autorizado VAPORA en el Zulia.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
